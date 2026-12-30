@@ -1,0 +1,2 @@
+// Ajustes principales: fechas aceptadas, canción y secuencia de imágenes.
+window.GIFT_CONFIG={validDates:["13/06/2026","14/06/2026"],musicPath:"assets/musica/cancion.mp3",musicVolume:.48,flipbook:{folder:"assets/osito/frames/",prefix:"frame-",extension:".png",totalFrames:40,fps:15}};

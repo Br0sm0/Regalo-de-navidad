@@ -1,0 +1,1 @@
+Agrega frame-001.png hasta frame-030.png. Revisa LEEME.md.
